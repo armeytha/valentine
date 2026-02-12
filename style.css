@@ -1,0 +1,136 @@
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+/* login */
+.login-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff4d6d,#ff9ecf,#ffffff);
+}
+
+.login-box{
+background:white;
+padding:35px;
+border-radius:20px;
+text-align:center;
+width:300px;
+}
+
+.login-box input{
+padding:10px;
+width:90%;
+margin-top:10px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.login-box button{
+margin-top:15px;
+padding:10px 20px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* transition */
+.transition-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#ff4d6d;
+color:white;
+padding:20px;
+}
+
+/* envelope */
+.envelope-page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:#ff9ecf;
+color:white;
+}
+
+.envelope{
+cursor:pointer;
+font-size:50px;
+}
+
+/* halaman utama */
+.valentine-page{
+background:linear-gradient(135deg,#ff4d6d,#ff9ecf,#ffffff);
+min-height:100vh;
+padding:25px;
+overflow-x:hidden;
+overflow-y:auto;
+text-align:center;
+}
+
+.title{color:white}
+.subtitle{color:white;margin-bottom:20px}
+
+.main-photo{
+width:230px;
+border-radius:20px;
+margin-top:20px;
+}
+
+.gallery img{
+width:140px;
+border-radius:15px;
+margin:10px;
+}
+
+.message{
+max-width:750px;
+margin:auto;
+white-space:pre-line;
+padding:40px 10px 150px 10px;
+font-size:17px;
+line-height:1.8;
+}
+
+.music-btn{
+padding:12px 25px;
+border:none;
+background:#ff4d6d;
+color:white;
+border-radius:20px;
+cursor:pointer;
+margin-bottom:40px;
+}
+
+/* love jatuh */
+.heart{
+position:absolute;
+top:-10px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(120vh);}
+}
+
+/* love meletup */
+.explode{
+position:absolute;
+animation:explode 1s forwards;
+}
+
+@keyframes explode{
+to{
+transform:translateY(-90px) scale(2);
+opacity:0;
+}
+}
